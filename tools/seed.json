@@ -1,0 +1,483 @@
+{
+ "settings": [
+  {
+   "setting_key": "site_name",
+   "setting_value": "Sumbul Fatima"
+  },
+  {
+   "setting_key": "site_title",
+   "setting_value": "Sumbul Fatima — Web Developer"
+  },
+  {
+   "setting_key": "brand",
+   "setting_value": "sumbul."
+  },
+  {
+   "setting_key": "meta_description",
+   "setting_value": "Sumbul Fatima is a web developer who designs and builds fast, accessible and carefully crafted websites with HTML, CSS, JavaScript, ASP.NET, PHP and WordPress."
+  },
+  {
+   "setting_key": "theme_color",
+   "setting_value": "#0A0A0A"
+  },
+  {
+   "setting_key": "hero_eyebrow",
+   "setting_value": "Portfolio · Open to work"
+  },
+  {
+   "setting_key": "hero_line1",
+   "setting_value": "Sumbul Fatima,"
+  },
+  {
+   "setting_key": "hero_line2",
+   "setting_value": "*web* developer."
+  },
+  {
+   "setting_key": "hero_text",
+   "setting_value": "I design and build fast, accessible and carefully crafted websites, with clean code, confident typography and motion that earns its place."
+  },
+  {
+   "setting_key": "hero_cta",
+   "setting_value": "View selected work"
+  },
+  {
+   "setting_key": "hero_hint_hover",
+   "setting_value": "Hover to reveal colour"
+  },
+  {
+   "setting_key": "hero_hint_touch",
+   "setting_value": "Touch and drag to reveal colour"
+  },
+  {
+   "setting_key": "about_text",
+   "setting_value": "I'm Sumbul Fatima, a web developer who enjoys turning ideas into fast, tidy websites. I work with PHP, WordPress, ASP.NET and Angular, and I care about the small details: clear layouts, readable code and pages that feel good to use on any screen."
+  },
+  {
+   "setting_key": "about_big",
+   "setting_value": "A web developer with an eye for *detail*, building clean, responsive interfaces that feel effortless to use."
+  },
+  {
+   "setting_key": "skills_big",
+   "setting_value": "A full-stack toolkit, from *responsive interfaces* to the databases behind them."
+  },
+  {
+   "setting_key": "projects_big",
+   "setting_value": "Selected work where *design and code* meet, each project a chance to sharpen the craft."
+  },
+  {
+   "setting_key": "projects_kicker",
+   "setting_value": "How a project goes"
+  },
+  {
+   "setting_key": "experience_big",
+   "setting_value": "Hands-on experience from a *remote internship* and a steady habit of building on my own."
+  },
+  {
+   "setting_key": "experience_kicker",
+   "setting_value": "What I bring to a team"
+  },
+  {
+   "setting_key": "contact_big",
+   "setting_value": "Hi *you*"
+  },
+  {
+   "setting_key": "contact_note",
+   "setting_value": "nn"
+  },
+  {
+   "setting_key": "contact_text",
+   "setting_value": "tt"
+  },
+  {
+   "setting_key": "email",
+   "setting_value": "fatimasumbul423@gmail.com"
+  },
+  {
+   "setting_key": "github_url",
+   "setting_value": "https://github.com/fatimasumbul423-cyber"
+  },
+  {
+   "setting_key": "linkedin_url",
+   "setting_value": "https://www.linkedin.com/in/sumbul-fatima-5842b444b/"
+  },
+  {
+   "setting_key": "instagram_url",
+   "setting_value": ""
+  },
+  {
+   "setting_key": "footer_tagline",
+   "setting_value": "Web developer crafting bold, considered websites with care for every detail."
+  }
+ ],
+ "cards": [
+  {
+   "id": 1,
+   "section": "about",
+   "title": "What I do",
+   "body": "I design and build responsive websites end to end, from the first sketch and prototype to polished, deployed code.",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "section": "about",
+   "title": "What I value",
+   "body": "Strong contrast, confident typography and motion that serves the content instead of competing with it.",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "section": "about",
+   "title": "How I work",
+   "body": "Methodically. I test ideas early, simplify wherever I can, and refine until every detail is intentional.",
+   "sort_order": 3
+  },
+  {
+   "id": 4,
+   "section": "projects",
+   "title": "Understand",
+   "body": "I start with the goal, the audience and a few quick sketches, so the structure is clear before any code is written.",
+   "sort_order": 1
+  },
+  {
+   "id": 5,
+   "section": "projects",
+   "title": "Design and prototype",
+   "body": "Layouts, type and colour are tested in a prototype first, which keeps the build fast and the decisions deliberate.",
+   "sort_order": 2
+  },
+  {
+   "id": 6,
+   "section": "projects",
+   "title": "Build and refine",
+   "body": "I code it mobile-first, test on real screens and polish spacing, motion and accessibility before handoff.",
+   "sort_order": 3
+  },
+  {
+   "id": 7,
+   "section": "experience",
+   "title": "Clear communication",
+   "body": "I share progress early, ask questions sooner rather than later, and take feedback well.",
+   "sort_order": 1
+  },
+  {
+   "id": 8,
+   "section": "experience",
+   "title": "Ownership",
+   "body": "I follow a task from sketch to deployment and check my own work before anyone else has to.",
+   "sort_order": 2
+  },
+  {
+   "id": 9,
+   "section": "experience",
+   "title": "Curiosity",
+   "body": "I learn new tools by building with them, and I enjoy turning what I learn into reusable components.",
+   "sort_order": 3
+  }
+ ],
+ "skill_groups": [
+  {
+   "id": 1,
+   "title": "Front-end",
+   "description": "HTML, CSS and JavaScript for structure, style and behaviour, with Bootstrap for fast, responsive layouts and Angular for larger interfaces.",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "title": "Back-end",
+   "description": "Server-side development with ASP.NET and PHP, building the logic that powers dynamic websites and web applications.",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "title": "Data & CMS",
+   "description": "Relational databases in SQL Server and MySQL, plus WordPress for content-managed websites that clients can update themselves.",
+   "sort_order": 3
+  }
+ ],
+ "skills": [
+  {
+   "id": 1,
+   "group_id": 1,
+   "name": "HTML",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "group_id": 1,
+   "name": "CSS",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "group_id": 1,
+   "name": "JavaScript",
+   "sort_order": 3
+  },
+  {
+   "id": 4,
+   "group_id": 1,
+   "name": "Bootstrap",
+   "sort_order": 4
+  },
+  {
+   "id": 5,
+   "group_id": 1,
+   "name": "Angular",
+   "sort_order": 5
+  },
+  {
+   "id": 6,
+   "group_id": 2,
+   "name": "ASP.NET",
+   "sort_order": 1
+  },
+  {
+   "id": 7,
+   "group_id": 2,
+   "name": "PHP",
+   "sort_order": 2
+  },
+  {
+   "id": 8,
+   "group_id": 3,
+   "name": "SQL Server",
+   "sort_order": 1
+  },
+  {
+   "id": 9,
+   "group_id": 3,
+   "name": "MySQL",
+   "sort_order": 2
+  },
+  {
+   "id": 10,
+   "group_id": 3,
+   "name": "WordPress",
+   "sort_order": 3
+  }
+ ],
+ "marquee_words": [
+  {
+   "id": 1,
+   "line_no": 1,
+   "word": "HTML",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "line_no": 1,
+   "word": "CSS",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "line_no": 1,
+   "word": "JavaScript",
+   "sort_order": 3
+  },
+  {
+   "id": 4,
+   "line_no": 1,
+   "word": "Bootstrap",
+   "sort_order": 4
+  },
+  {
+   "id": 5,
+   "line_no": 1,
+   "word": "ASP.NET",
+   "sort_order": 5
+  },
+  {
+   "id": 6,
+   "line_no": 1,
+   "word": "Angular",
+   "sort_order": 6
+  },
+  {
+   "id": 7,
+   "line_no": 1,
+   "word": "PHP",
+   "sort_order": 7
+  },
+  {
+   "id": 8,
+   "line_no": 1,
+   "word": "WordPress",
+   "sort_order": 8
+  },
+  {
+   "id": 9,
+   "line_no": 1,
+   "word": "SQL Server",
+   "sort_order": 9
+  },
+  {
+   "id": 10,
+   "line_no": 1,
+   "word": "MySQL",
+   "sort_order": 10
+  },
+  {
+   "id": 11,
+   "line_no": 2,
+   "word": "Front-End",
+   "sort_order": 1
+  },
+  {
+   "id": 12,
+   "line_no": 2,
+   "word": "Back-End",
+   "sort_order": 2
+  },
+  {
+   "id": 13,
+   "line_no": 2,
+   "word": "Databases",
+   "sort_order": 3
+  },
+  {
+   "id": 14,
+   "line_no": 2,
+   "word": "CMS Development",
+   "sort_order": 4
+  },
+  {
+   "id": 15,
+   "line_no": 2,
+   "word": "Responsive Design",
+   "sort_order": 5
+  }
+ ],
+ "projects": [
+  {
+   "id": 1,
+   "title": "Honey & Oat Café",
+   "tech": "HTML · CSS · JavaScript",
+   "description": "A mobile-first café website with an animated menu, smooth page transitions and a warm, inviting visual identity.",
+   "meta": "Design · Development",
+   "url": "https://github.com/fatimasumbul423-cyber",
+   "is_visible": 1,
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "title": "Petal Planner",
+   "tech": "Angular · Bootstrap · CSS",
+   "description": "A weekly planner with drag-and-drop tasks, built with Angular and a refined monochrome interface.",
+   "meta": "Design · Development",
+   "url": "https://github.com/fatimasumbul423-cyber",
+   "is_visible": 1,
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "title": "Fern Journal",
+   "tech": "HTML · CSS · Custom fonts",
+   "description": "A reading-first blog layout with sharp typography, generous spacing and a comfortable line length on every screen.",
+   "meta": "Typography · Development",
+   "url": "https://github.com/fatimasumbul423-cyber",
+   "is_visible": 1,
+   "sort_order": 3
+  }
+ ],
+ "experiences": [
+  {
+   "id": 1,
+   "title": "Frontend Intern, Studio Willow",
+   "period": "Remote · Spring – Summer 2026",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "title": "Independent projects",
+   "period": "Ongoing",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "title": "Education",
+   "period": "2 years",
+   "sort_order": 3
+  }
+ ],
+ "experience_points": [
+  {
+   "id": 1,
+   "experience_id": 1,
+   "point": "Translated design files into responsive, pixel-accurate page layouts.",
+   "sort_order": 1
+  },
+  {
+   "id": 2,
+   "experience_id": 1,
+   "point": "Improved navigation and form flows based on user feedback.",
+   "sort_order": 2
+  },
+  {
+   "id": 3,
+   "experience_id": 1,
+   "point": "Matched spacing, type and component states to the approved designs.",
+   "sort_order": 3
+  },
+  {
+   "id": 4,
+   "experience_id": 1,
+   "point": "Tested every page on phones and desktop browsers before handoff.",
+   "sort_order": 4
+  },
+  {
+   "id": 5,
+   "experience_id": 2,
+   "point": "Designing and shipping small themed sites to sharpen layout and animation skills.",
+   "sort_order": 1
+  },
+  {
+   "id": 6,
+   "experience_id": 2,
+   "point": "Maintaining a library of reusable components.",
+   "sort_order": 2
+  },
+  {
+   "id": 7,
+   "experience_id": 2,
+   "point": "Learning new frameworks by rebuilding interfaces I admire.",
+   "sort_order": 3
+  },
+  {
+   "id": 8,
+   "experience_id": 3,
+   "point": "2-year program in Computer Science",
+   "sort_order": 1
+  }
+ ],
+ "contact_links": [
+  {
+   "id": 1,
+   "label": "email",
+   "value": "fatimasumbul423@gmail.com",
+   "sort_order": 1,
+   "is_visible": 1
+  },
+  {
+   "id": 2,
+   "label": "github",
+   "value": "https://github.com/fatimasumbul423-cyber",
+   "sort_order": 2,
+   "is_visible": 1
+  },
+  {
+   "id": 3,
+   "label": "linkedin",
+   "value": "https://www.linkedin.com/in/sumbul-fatima-5842b444b/",
+   "sort_order": 3,
+   "is_visible": 1
+  },
+  {
+   "id": 5,
+   "label": "x",
+   "value": "https://x.com/sumbul",
+   "sort_order": 9,
+   "is_visible": 1
+  }
+ ]
+}
